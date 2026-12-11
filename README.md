@@ -1,5 +1,7 @@
 # BayesRoute
 
+<img width="432" height="282" alt="bayesroute" src="https://github.com/user-attachments/assets/f8b1b085-fd20-45a1-84b6-80355db98cb7" />
+
 Probabilistic risk-aware last-mile routing optimization in a simulated kano urban network
 
 A delivery can follow the fastest route on average and still arrive late. The reason is the tail of the journey-time distribution: a few very bad trips can dominate the chance of missing a deadline. This project asks whether a model that treats travel time as a distribution can make a better routing decision than a model that only looks at the mean.
