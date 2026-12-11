@@ -1,7 +1,4 @@
-<img width="432" height="282" alt="bayesroute" src="https://github.com/user-attachments/assets/f8b1b085-fd20-45a1-84b6-80355db98cb7" />
-
 # BayesRoute
-
 Probabilistic risk-aware last-mile routing optimization in a simulated kano urban network
 
 A delivery can follow the fastest route on average and still arrive late. The reason is the tail of the journey-time distribution: a few very bad trips can dominate the chance of missing a deadline. This project asks whether a model that treats travel time as a distribution can make a better routing decision than a model that only looks at the mean.
@@ -9,6 +6,8 @@ A delivery can follow the fastest route on average and still arrive late. The re
 The setting is a schematic Kano road network. All road traits, conditions, trips and reports are simulated from a stated probabilistic story. I fit a two-regime log-normal mixture to journey times, train a logistic classifier and a small neural network, update congestion odds with Bayes' rule, and compare candidate routes by expected loss.
 
 The main result is a decision result, not a traffic forecast. Under a 35-minute deadline and a 12-unit-per-minute lateness penalty, the route with the lowest expected loss is not always the route with the lowest average time. The report also shows where the models are miscalibrated and what the synthetic evidence cannot support.
+
+<img width="432" height="282" alt="bayesroute" src="https://github.com/user-attachments/assets/f8b1b085-fd20-45a1-84b6-80355db98cb7" />
 
 ## What is in the repo
 
