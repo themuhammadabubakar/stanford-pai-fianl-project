@@ -1,6 +1,6 @@
-# BayesRoute
-
 <img width="432" height="282" alt="bayesroute" src="https://github.com/user-attachments/assets/f8b1b085-fd20-45a1-84b6-80355db98cb7" />
+
+# BayesRoute
 
 Probabilistic risk-aware last-mile routing optimization in a simulated kano urban network
 
