@@ -97,3 +97,5 @@ Current synthetic data: 20 nodes, 40 directed roads, 6,000 road traversals. Seve
 ## Project Preview
 
 A detailed walkthrough for the project is available at [Stanford's PAI Website](https://pai.stanford.edu/pai1/showcase)
+
+Checkout [My Portfolio](https://pai.stanford.edu/pai1/portfolio/JU8alGcXL6XtaZb1BcwL3daZAhz1) to see more projects
